@@ -4,6 +4,10 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+## [0.8.10] - 2026-12-13
+
+- 适配 DSH Core `0.3.0-alpha.1` 的凭据入口、模型目录与设置插槽，保留 `0.2.1-rc.3` 的兼容路径。完成离线验证，未作实机运行验收。
+
 ## [0.8.9] - 2026-10-30
 
 ### Added
