@@ -81,7 +81,7 @@ dsh plugin --profile web add <local-directory-or-package-spec>
 
 ## 兼容性与验证
 
-当前低层适配器合同针对[官方 dsh-v0.2.1-rc.3 源码](https://github.com/deepseek-ai/deepseek-harness/tree/1f81c047fc48fa190a683e469daa699857e9afe8)中的 `@deepseek-ai/dsh-llm` / `dsh-llm-pi-ai` 等 **Core 包 0.2.1-rc.3** 核对，pi-ai peer 固定为 **1.2.0**（官方适配器依赖范围为 `^1.1.0`）；不是桌面壳版本声明。manifest 使用窄 peer 范围，`optional` 元数据仅避免包管理器自动安装另一份宿主包，功能运行时仍要求宿主提供这些包。其它版本需要重新运行契约测试后调整兼容声明。
+清单允许官方 DSH Core `0.2.1-rc.3`（pi-ai `1.2.0`）和 [`0.3.0-alpha.1`](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-alpha.1)（pi-ai `^1.9.0`），不按桌面壳版本判断。插件复用宿主适配器实际解析的 pi-ai；peer 的 `optional` 元数据仅避免另装宿主包，不代表运行时可缺少这些包。新版兼容核对覆盖凭据规范化出口、原始 provider 字典及扁平 `/provider` 条目；完整 Profile 加载、浏览器设置页和远端推理需在目标宿主另验。
 
 项目依赖准备好后，开发验证：
 

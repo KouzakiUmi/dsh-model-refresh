@@ -447,12 +447,12 @@ export const inject = ['slots', 'locale']
 export function apply(ctx: {
   slots: {
     inject: (name: string, setup: () => (() => void) | void) => void
-    entries: (name: string) => readonly unknown[]
+    entries: (name: string) => readonly { id?: string; options?: { id?: string } }[]
     register: (spec: { name: string; id?: string; key?: string; order?: number; label?: () => string; inject: () => unknown }, component: unknown) => (() => void)
   }
 }): void {
   ctx.slots.inject('settings.section', () => {
-    if (ctx.slots.entries('settings.section').some((entry) => (entry as { id?: string }).id === 'model-refresh')) return () => undefined
+    if (ctx.slots.entries('settings.section').some((entry) => (entry.options?.id ?? entry.id) === 'model-refresh')) return () => undefined
     return ctx.slots.register({ name: 'settings.section', id: 'model-refresh', order: 17, label: () => '模型刷新（高级）', inject: () => ({}) }, ModelRefreshSettings)
   })
 }
