@@ -4,6 +4,9 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+- 放行 DSH Core `0.3.0-rc.1` 和同版本宿主 peers，继续保留 `0.2.1-rc.3` 与 `0.3.0-alpha.1`。通过官方 RC1 宿主包的离线 Adapter 契约验证。
+- 冻结安装按 DSH 的构建政策明确跳过 `@google/genai` 和 `protobufjs` 的安装期脚本，仅保留 esbuild 的安装构建。
+
 ## [0.8.10] - 2026-12-13
 
 - 适配 DSH Core `0.3.0-alpha.1` 的凭据入口、模型目录与设置插槽，保留 `0.2.1-rc.3` 的兼容路径。完成离线验证，未作实机运行验收。

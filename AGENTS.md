@@ -14,7 +14,7 @@
 
 ## 兼容性与验收
 
-- 当前兼容目标为官方 DSH Core `0.2.1-rc.3` 和 pi-ai `1.2.0`，以宿主实际导出的运行时契约为准。
+- 当前兼容目标为官方 DSH Core `0.2.1-rc.3`、`0.3.0-alpha.1` 与 `0.3.0-rc.1`，以宿主实际导出的运行时契约与其解析的 pi-ai 版本为准。
 - 行为修改必须更新离线回归测试与用户文档。常规验证运行 `node scripts/test-all.mjs`、`node scripts/build-client.mjs`、`node scripts/check-manifest.mjs`。
 - `scripts/preflight-mirror-core.mjs` 仅用于对目标已安装库进行离线契约核验；实际 Profile 加载、浏览器交互和远端推理需独立验证。
 - 不提交凭据、状态文件、安装包、`dist/`、`.work/` 下的本地审查资料或构建产物。

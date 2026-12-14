@@ -5,3 +5,6 @@
 # build:client 依赖 esbuild 的 postinstall 落盘原生二进制，故显式允许。
 allowBuilds:
   esbuild: true
+  # 跟随 DSH RC1：使用 SDK 与 protobuf 的已发布产物，不运行安装期脚本。
+  '@google/genai': false
+  protobufjs: false
