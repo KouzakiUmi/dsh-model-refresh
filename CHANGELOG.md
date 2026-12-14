@@ -4,6 +4,10 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+## [0.8.11] - 2026-12-14
+
+- 放行官方 DSH Core `0.3.0-rc.2` 及同版本 peers，保留原有宿主版本范围。
+
 - 放行 DSH Core `0.3.0-rc.1` 和同版本宿主 peers，继续保留 `0.2.1-rc.3` 与 `0.3.0-alpha.1`。通过官方 RC1 宿主包的离线 Adapter 契约验证。
 - 冻结安装按 DSH 的构建政策明确跳过 `@google/genai` 和 `protobufjs` 的安装期脚本，仅保留 esbuild 的安装构建。
 

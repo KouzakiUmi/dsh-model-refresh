@@ -1,14 +1,14 @@
 {
   "name": "dsh-model-refresh",
   "displayName": "模型目录刷新（pi-ai 上游 → 路由）",
-  "version": "0.8.10",
+  "version": "0.8.11",
   "description": "以 refresh-* 独立 provider 提供最新 pi-ai 模型目录，复用已安装协议能力，不改原路由或安装目录。",
-  "engines": { "node": ">=22.19.0", "dsh": "0.2.1-rc.3 || 0.3.0-alpha.1 || 0.3.0-rc.1" },
+  "engines": { "node": ">=22.19.0", "dsh": "0.2.1-rc.3 || 0.3.0-alpha.1 || 0.3.0-rc.1 || 0.3.0-rc.2" },
   "peerDependencies": {
-    "@deepseek-ai/dsh-llm": "0.2.1-rc.3 || 0.3.0-alpha.1 || 0.3.0-rc.1",
-    "@deepseek-ai/dsh-llm-pi-ai": "0.2.1-rc.3 || 0.3.0-alpha.1 || 0.3.0-rc.1",
-    "@deepseek-ai/dsh-credentials": "0.2.1-rc.3 || 0.3.0-alpha.1 || 0.3.0-rc.1",
-    "@deepseek-ai/dsh-launch-environment": "0.2.1-rc.3 || 0.3.0-alpha.1 || 0.3.0-rc.1",
+    "@deepseek-ai/dsh-llm": "0.2.1-rc.3 || 0.3.0-alpha.1 || 0.3.0-rc.1 || 0.3.0-rc.2",
+    "@deepseek-ai/dsh-llm-pi-ai": "0.2.1-rc.3 || 0.3.0-alpha.1 || 0.3.0-rc.1 || 0.3.0-rc.2",
+    "@deepseek-ai/dsh-credentials": "0.2.1-rc.3 || 0.3.0-alpha.1 || 0.3.0-rc.1 || 0.3.0-rc.2",
+    "@deepseek-ai/dsh-launch-environment": "0.2.1-rc.3 || 0.3.0-alpha.1 || 0.3.0-rc.1 || 0.3.0-rc.2",
     "@earendil-works/pi-ai": "1.2.0 || ^1.9.0"
   },
   "peerDependenciesMeta": {
