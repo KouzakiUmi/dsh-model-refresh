@@ -4,6 +4,10 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+## [0.8.12] - 2026-12-25
+
+- DSH 安装兼容范围仅保留最低宿主版本 `>=0.2.1-rc.3`；相关 DSH peers 采用无上限下限范围并覆盖 0.3、0.4 已发布预发布线。官方 Core `0.4.0-alpha.1` 通过真实宿主 Adapter 离线契约预检，未作生产 Profile、浏览器或远端推理验收。
+
 ## [0.8.11] - 2026-12-14
 
 - 放行官方 DSH Core `0.3.0-rc.2` 及同版本 peers，保留原有宿主版本范围。

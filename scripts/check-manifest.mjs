@@ -28,8 +28,14 @@ if (!dsh.bundle || !dsh.bundle.patch) fail('缺少 dsh.bundle.patch');
 else if (!existsSync(join(root, dsh.bundle.patch))) fail('dsh.bundle.patch 指向的文件不存在: ' + dsh.bundle.patch);
 else ok('dsh.bundle.patch -> ' + dsh.bundle.patch);
 
+if (pkg.engines?.dsh !== '>=0.2.1-rc.3') fail('DSH 仅声明最低宿主版本，不应重新引入版本上限或固定白名单');
+else ok('engines.dsh = ' + pkg.engines.dsh);
+
 const peer = pkg.peerDependencies || {};
 const corePeers = Object.keys(peer).filter((k) => k.startsWith('@deepseek-ai/'));
+for (const name of corePeers.filter(name => name.startsWith('@deepseek-ai/dsh-'))) {
+  if (peer[name] !== '>=0.2.1-rc.3 || >=0.3.0-alpha.1 || >=0.4.0-alpha.1') fail(name + ' peer 范围意外收紧');
+}
 const coreDeps = Object.keys(pkg.dependencies || {}).filter((k) => k.startsWith('@deepseek-ai/'));
 if (coreDeps.length > 0) fail('@deepseek-ai/* 出现在 dependencies（应只在 peerDependencies）: ' + coreDeps.join(', '));
 else ok(corePeers.length ? `核心包仅声明在 peerDependencies（${corePeers.length} 个）` : '未声明 @deepseek-ai/* 依赖');
