@@ -9,16 +9,16 @@ importers:
   .:
     dependencies:
       '@deepseek-ai/dsh-credentials':
-        specifier: 0.2.1-rc.3 || 0.3.0-alpha.1 || 0.3.0-rc.1 || 0.3.0-rc.2
+        specifier: '>=0.2.1-rc.3 || >=0.3.0-alpha.1 || >=0.4.0-alpha.1'
         version: 0.2.1-rc.3(@deepseek-ai/cordis@4.0.5)
       '@deepseek-ai/dsh-launch-environment':
-        specifier: 0.2.1-rc.3 || 0.3.0-alpha.1 || 0.3.0-rc.1 || 0.3.0-rc.2
+        specifier: '>=0.2.1-rc.3 || >=0.3.0-alpha.1 || >=0.4.0-alpha.1'
         version: 0.2.1-rc.3(@deepseek-ai/cordis@4.0.5)
       '@deepseek-ai/dsh-llm':
-        specifier: 0.2.1-rc.3 || 0.3.0-alpha.1 || 0.3.0-rc.1 || 0.3.0-rc.2
+        specifier: '>=0.2.1-rc.3 || >=0.3.0-alpha.1 || >=0.4.0-alpha.1'
         version: 0.2.1-rc.3(@deepseek-ai/cordis@4.0.5)
       '@deepseek-ai/dsh-llm-pi-ai':
-        specifier: 0.2.1-rc.3 || 0.3.0-alpha.1 || 0.3.0-rc.1 || 0.3.0-rc.2
+        specifier: '>=0.2.1-rc.3 || >=0.3.0-alpha.1 || >=0.4.0-alpha.1'
         version: 0.2.1-rc.3(80dc774d0dfeeb536ae52a37dea51368)
       '@earendil-works/pi-ai':
         specifier: 1.2.0 || ^1.9.0

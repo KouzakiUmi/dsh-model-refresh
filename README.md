@@ -81,7 +81,7 @@ dsh plugin --profile web add <local-directory-or-package-spec>
 
 ## 兼容性与验证
 
-清单允许官方 DSH Core `0.2.1-rc.3`（pi-ai `1.2.0`）、[`0.3.0-alpha.1`](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-alpha.1)、[`0.3.0-rc.1`](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.1) 和 [`0.3.0-rc.2`](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.2)（0.3.0 宿主的 pi-ai peer 为 `^1.9.0`），不按桌面壳版本判断。插件复用宿主适配器实际解析的 pi-ai；peer 的 `optional` 元数据仅避免另装宿主包，不代表运行时可缺少这些包。新版兼容核对覆盖凭据规范化出口、原始 provider 字典及扁平 `/provider` 条目；RC1 使用官方宿主包及上游锁定的 pi-ai `1.9.0` 通过了离线 Adapter 契约预检（安装版 peers、无网络的模型解析与流事件）。完整 Profile 加载、浏览器设置页和远端推理需在目标宿主另验。
+清单最低宿主版本为 `>=0.2.1-rc.3`，宿主版本范围不设上限；常规包管理器默认不匹配其他版本线的预发布版，因此 DSH peers 额外列出已发布的 0.3.0 与 0.4.0 预发布线最低版本。范围允许加载尝试，不意味着未经验证的宿主契约一定兼容。此前核验或目标版本包括官方 DSH Core `0.2.1-rc.3`（pi-ai `1.2.0`）、[`0.3.0-alpha.1`](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-alpha.1)、[`0.3.0-rc.1`](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.1) 和 [`0.3.0-rc.2`](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.2)（0.3.0 宿主的 pi-ai peer 为 `^1.9.0`），不按桌面壳版本判断。插件复用宿主适配器实际解析的 pi-ai；peer 的 `optional` 元数据仅避免另装宿主包，不代表运行时可缺少这些包。新版兼容核对覆盖凭据规范化出口、原始 provider 字典及扁平 `/provider` 条目；RC1 使用官方宿主包及上游锁定的 pi-ai `1.9.0` 通过了离线 Adapter 契约预检（安装版 peers、无网络的模型解析与流事件）。官方 Core `0.4.0-alpha.1`（宿主 pi-ai `1.11.0`）同样通过上述离线 Adapter 契约预检。完整 Profile 加载、浏览器设置页和远端推理需在目标宿主另验。
 
 项目依赖准备好后，开发验证：
 
